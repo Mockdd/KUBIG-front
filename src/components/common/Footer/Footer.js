@@ -32,11 +32,11 @@ export default function Footer() {
                 <br />
                 Professor | 임성빈 교수님 (고려대 통계학과)
                 <br />
-                22nd President | 기광민 | 010-8535-4705
+                23nd President | 강서연 | 010-5167-3911
                 <br />
-                22nd President | 박준희 | 010-5909-3711
+                23nd President | 강준석 | 010-2310-0581
                 <br />
-                22nd President | 이예지 | 010-4726-2895
+                23nd President | 김연주 | 010-3408-8875
                 <br />
                 Gmail | kubigkorea@gmail.com
               </p>
