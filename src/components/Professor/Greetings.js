@@ -1,6 +1,6 @@
 import React from "react";
 import { styled } from "styled-components";
-import president from "../../image/22nd_president.jpg";
+import president from "../../image/24th_president.jpeg";
 
 export default function Greetings() {
   return (
@@ -33,7 +33,7 @@ export default function Greetings() {
               <TextBox>
                 <p>
                   {" "}
-                  안녕하세요, KUBIG 22대 학회장 <b>기광민, 박준희, 이예지</b>
+                  안녕하세요, KUBIG 24대 학회장 <b>박서희, 이세훈, 이은서</b>
                   입니다. 2025년 현재, 우리는 빠른 혁신의 시대에 살고 있습니다.
                   세계는 방대한 데이터의 흐름 속에서 움직이며, 이러한
                   데이터로부터 얻어진 인사이트는 우리가 의식하지 못하는 사이에
