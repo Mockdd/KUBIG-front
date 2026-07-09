@@ -22,7 +22,7 @@ export default function Requirements() {
         </RequirementsItem>
       </RequirementsItemWrapper>
       <ApplyBtn
-        onClick={() => window.open("https://forms.gle/34rC55h4SxR7Q6xN9")}
+        onClick={() => window.open("https://docs.google.com/forms/d/1Necs1T7QeBMqrBdUWLdkglclpvv4XUP-SDJQN6DHeyU/edit?usp=drive_web&ouid=113240181492849007824")}
       >
         <h3>APPLY</h3>
       </ApplyBtn>
